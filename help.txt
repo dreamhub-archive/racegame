@@ -1,0 +1,82 @@
+----------------------
+Racing Game Help
+----------------------
+
+
+Entering the Game
+----------------------
+When you enter the game one of four things
+could be happining.
+
+1.) The map isn't loaded yet
+	If the map isn't loaded and you are
+a player, then you just wait until the host
+selects a map.
+
+2.) The map is loaded and the game isn't full
+	If you want to join in the next race
+you click on join the game in the statpanel.
+
+3.) The map is loaded but the game is full
+	If the game is full you can't join
+the race but you can wait until the race
+starts and be a watcher.
+
+4.) The race has already started
+	If the race has already started you
+can't play until the next race.  But you
+can watch the race and follow along one of
+the cars.
+
+Selecting a Car
+----------------------
+When you join in a game you are givin the
+choice to choose a car.  The cars all have
+these stats.
+
+Max Velocity - The top speed a car can reach.
+Acceleration - How quickly a car gets speed.
+Brakes - How quickly a car can come to a stop.
+Turning - How quickly a car can make a turn.
+Fuel - How long the car can go before it will
+	go real slow.
+
+New players should select a car with a large
+amount of fuel, good acceleration, and
+good turning.
+
+Good starting cars are the Tempest and Mirage.
+
+Racing
+------------------------
+The goal is to get around the track faster than
+your opponents hitting all the checkpoints and
+then the finish line a set number of times.  If
+you miss a checkpoint and hit a wrong one you will
+be given a warning.  At this time you should
+probably use the reset verb to go back to the
+last checkpoint you hit that counted.  If you
+have no hope of finishing before anyone and you
+don't feel like finishing you can use the giveup
+verb to end prematurly.
+
+Controls
+-------------------------
+Up - Accelerate forward
+Left - Turns left
+Right - Turns right
+Down - Brakes
+Center - Turbo
+
+You can use the diagonal keys too to combine the
+various moves(ie: Up-left key accelerates and
+turns left.)
+
+Watcher
+--------------------------
+If the map was already full or you joined during a
+race in progress you will be a watcher.  A watcher
+has no icon or goal in the game.  But as a watcher
+you can follow other players and monitor their stats
+and position.  When the game ends you will have a
+chance to join in the next race.

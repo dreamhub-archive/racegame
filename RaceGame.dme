@@ -1,0 +1,38 @@
+// DM Environment file for RaceGame.dme.
+// All manual changes should be made outside the BEGIN_ and END_ blocks.
+// New source code should be placed in .dm files: choose File/New --> Code File.
+
+#define NUM_IMAGES 90
+#define NUM_CAR_IMAGES 6
+#define TRIG_PRECISION 360
+#define UNIT_PER_MILE 36000
+#define UPDATE_TICK 5
+#define DESCFILE "desc.txt"
+
+// BEGIN_INTERNALS
+// END_INTERNALS
+// BEGIN_FILE_DIR
+#define FILE_DIR .
+// END_FILE_DIR
+
+// BEGIN_PREFERENCES
+// END_PREFERENCES
+
+// BEGIN_INCLUDE
+#include "Bar.dm"
+#include "Car.dm"
+#include "client.dm"
+#include "Description.dm"
+#include "Host.dm"
+#include "Joiner.dm"
+#include "LEDDisplay.dm"
+#include "map.dm"
+#include "preview.dm"
+#include "RaceGame.dm"
+#include "randommap.dm"
+#include "Record.dm"
+#include "utility.dm"
+#include "Watcher.dm"
+#include "introscreen.dmp"
+// END_INCLUDE
+
